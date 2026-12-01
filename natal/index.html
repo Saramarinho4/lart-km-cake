@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-PT" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coleção de Natal | L'Art KM Cake</title>
+<meta name="description" content="Coleção de Natal L'Art KM Cake: bolos artesanais em South London. Encomendas até 18 de dezembro. Christmas Collection: handmade cakes in South London.">
+<link rel="icon" href="../images/logo/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<meta property="og:title" content="Coleção de Natal · L'Art KM Cake">
+<meta property="og:image" content="img/hero.jpg">
+<style>
+:root{
+  --pine:#5a1222; --pine-2:#6e1a2c; --pine-soft:#f4ebe3; --leaf:#b8955a;
+  --red:#6e1a2c; --red-2:#83233a; --gold:#c4a265; --gold-soft:#efe3cc;
+  --snow:#faf6f0; --ink:#2a1d18; --muted:#6c5a50;
+  --serif:'Playfair Display',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif; --script:'Great Vibes',cursive;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--snow);line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit}
+html[data-lang="pt"] .en,html[data-lang="en"] .pt{display:none!important}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+
+/* header */
+.top{position:sticky;top:0;z-index:30;background:rgba(58,10,22,.97);color:#fff;border-bottom:1px solid rgba(196,162,101,.6)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.8rem;padding-bottom:.8rem}
+.brand{font-family:var(--serif);font-size:1.25rem;text-decoration:none;white-space:nowrap}
+.brand small{display:block;font-family:var(--sans);font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+.lang{display:flex;gap:2px;border:1px solid rgba(201,162,78,.6);border-radius:99px;padding:2px}
+.lang button{background:none;border:0;color:#fff;padding:.25rem .75rem;border-radius:99px;font-size:.75rem;letter-spacing:.12em;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--gold);color:var(--pine)}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(ellipse at 75% 20%,#7a2236 0%,#5a1222 45%,#2e0812 100%);color:#fff;overflow:hidden;border-bottom:1px solid var(--gold)}
+.snow{position:absolute;inset:0;pointer-events:none;background-image:
+ radial-gradient(1.5px 1.5px at 20px 30px,#fff7,transparent),radial-gradient(1px 1px at 90px 120px,#e8d3a666,transparent),
+ radial-gradient(1.5px 1.5px at 160px 60px,#fff5,transparent),radial-gradient(1px 1px at 230px 170px,#e8d3a688,transparent),
+ radial-gradient(1.5px 1.5px at 300px 90px,#fff4,transparent);background-size:320px 220px;animation:fall 18s linear infinite}
+@keyframes fall{to{background-position:0 660px}}
+@media (prefers-reduced-motion:reduce){.snow{animation:none}}
+.hero .wrap{position:relative;display:grid;gap:2rem;padding-top:3rem;padding-bottom:3.5rem;align-items:center}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1.1fr .9fr;padding-top:4.5rem;padding-bottom:5rem}}
+.eyebrow{display:inline-block;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(196,162,101,.5);padding:.35rem .9rem;border-radius:99px}
+.hero h1{color:#fff;font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;margin:1rem 0 .4rem}
+.hero h1 em{font-family:var(--script);font-style:normal;color:var(--gold);font-size:1.25em;display:block;line-height:1}
+.hero p.lead{color:#ead9d6;max-width:32rem;margin:0 0 1.6rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:0;border-radius:99px;padding:.9rem 1.6rem;font-weight:700;text-decoration:none;cursor:pointer;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--gold);color:#3a0a16;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.btn-red:hover{background:#d4b47a}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.hero-photo{position:relative;justify-self:center;max-width:380px;width:100%}
+.hero-photo img{border-radius:6px;border:1px solid var(--gold);outline:1px solid rgba(196,162,101,.4);outline-offset:8px;width:100%;height:auto;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.badge{position:absolute;left:-14px;bottom:28px;background:var(--snow);color:var(--pine);border-radius:4px;padding:.7rem 1rem;font-size:.82rem;letter-spacing:.04em;box-shadow:0 10px 25px rgba(0,0,0,.3);border:1px solid var(--gold)}
+.badge b{display:block;font-family:var(--serif);font-size:1.15rem;font-weight:600}
+
+/* info strip */
+.strip{background:#3a0a16;color:#ead9d6;border-bottom:1px solid rgba(196,162,101,.4);letter-spacing:.02em}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.6rem 1.5rem;padding-top:1rem;padding-bottom:1rem;font-size:.92rem;text-align:center}
+.strip b{color:var(--gold-soft)}
+
+/* section heads */
+section.block{padding:3.5rem 0}
+.head{text-align:center;margin-bottom:2.2rem}
+.head .script{font-family:var(--script);color:var(--gold);font-size:2rem;line-height:1}
+.head h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,4vw,2.6rem);margin:.2rem 0 .5rem;color:var(--pine)}
+.head p{color:var(--muted);margin:0 auto;max-width:34rem}
+.divider{width:120px;height:12px;margin:.8rem auto 0;background:linear-gradient(var(--gold),var(--gold)) left center/45px 1px no-repeat,linear-gradient(var(--gold),var(--gold)) right center/45px 1px no-repeat,radial-gradient(circle,var(--gold) 3px,transparent 3.5px) center/12px 12px no-repeat}
+
+/* cards */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:#fff;border-radius:8px;overflow:hidden;border:1px solid #eadfcd;box-shadow:0 8px 24px rgba(42,29,24,.06);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(42,29,24,.12)}
+.card .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--pine-soft)}
+.card .ph .bg{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(18px) brightness(1.05);opacity:.55}
+.card .ph img{position:relative;width:100%;height:100%;object-fit:contain}
+.price{position:absolute;z-index:2;top:12px;right:12px;background:rgba(250,246,240,.95);color:var(--pine);border:1px solid var(--gold);border-radius:4px;font-family:var(--serif);padding:.3rem .8rem;font-weight:700;font-size:.95rem}
+.tag{position:absolute;z-index:2;top:12px;left:12px;background:var(--pine);color:var(--gold-soft);border-radius:4px;padding:.25rem .7rem;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.card .bd{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card h3{font-family:var(--serif);font-weight:600;font-size:1.25rem;margin:0;color:var(--pine)}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.card label.f{font-size:.8rem;color:var(--muted);margin-top:.3rem}
+.card select{width:100%;padding:.6rem .7rem;border:1px solid #d9cbb3;border-radius:10px;background:var(--snow)}
+.card .add{margin-top:auto;padding-top:.7rem}
+.card .add .btn{width:100%;padding:.75rem 1rem}
+.btn-pine{background:var(--pine);color:#fff}
+.btn-pine:hover{background:var(--pine-2)}
+.card.in{border-color:var(--red);box-shadow:0 0 0 2px var(--red)}
+.card.in .btn-pine{background:var(--red)}
+
+/* order */
+.order{background:radial-gradient(ellipse at 50% 0%,#6e1a2c 0%,#3a0a16 100%);color:#fff;position:relative;overflow:hidden}
+.order .head h2{color:#fff}.order .head p{color:#f3dcdc}.order .head .script{color:var(--gold)}
+.panel{background:var(--snow);color:var(--ink);border-radius:10px;padding:1.4rem;max-width:46rem;margin:0 auto;border:1px solid var(--gold);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.panel h3{font-family:var(--serif);font-weight:600;color:var(--pine);margin:0 0 .8rem;font-size:1.2rem}
+.items{list-style:none;padding:0;margin:0 0 1rem}
+.items li{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px dashed #d9cbb3;align-items:center}
+.items li small{display:block;color:var(--muted)}
+.items .rm{background:none;border:0;color:var(--red);font-size:.8rem;cursor:pointer;text-decoration:underline}
+.empty{color:var(--muted);font-style:italic;margin:0 0 1rem}
+.fields{display:grid;gap:.8rem;grid-template-columns:1fr}
+@media(min-width:620px){.fields{grid-template-columns:1fr 1fr}.fields .full{grid-column:1/-1}}
+.fields label{display:flex;flex-direction:column;gap:.3rem;font-size:.85rem;color:var(--muted)}
+.fields input,.fields textarea{padding:.7rem .8rem;border:1px solid #d9cbb3;border-radius:10px;background:#fff;color:var(--ink)}
+.fields textarea{min-height:70px;resize:vertical}
+.opts{display:grid;gap:.6rem;grid-template-columns:1fr;margin:1rem 0}
+@media(min-width:620px){.opts{grid-template-columns:1fr 1fr}}
+.opt{display:flex;gap:.7rem;align-items:flex-start;border:1.5px solid #d9cbb3;border-radius:14px;padding:.85rem;cursor:pointer;background:#fff}
+.opt input{accent-color:var(--red);margin-top:.25rem}
+.opt b{display:block;color:var(--pine)}
+.opt small{color:var(--muted)}
+.opt:has(input:checked){border-color:var(--pine);background:#fbf3f0}
+.sum{background:var(--gold-soft);border-radius:14px;padding:1rem 1.1rem;margin:1rem 0}
+.sum div{display:flex;justify-content:space-between;padding:.2rem 0}
+.sum .tot{font-family:var(--serif);font-size:1.3rem;color:var(--pine);border-top:1px solid #d8c18e;margin-top:.35rem;padding-top:.5rem}
+.sum .dep{color:var(--red);font-weight:700}
+.note{font-size:.8rem;color:var(--muted);margin:.4rem 0 0}
+.send{width:100%;font-size:1.05rem;padding:1rem;background:#1f9d55;color:#fff}
+.send:hover{background:#178647}
+.send[disabled]{opacity:.5;cursor:not-allowed}
+.err{color:var(--red);font-size:.85rem;margin:.5rem 0 0;min-height:1.1em}
+
+/* deadlines */
+.dates{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.date{background:#fff;border-radius:18px;padding:1.4rem;text-align:center;border:1px solid #eadfcd;position:relative}
+.date .n{font-family:var(--serif);font-size:2.6rem;color:var(--red);line-height:1}
+.date .m{letter-spacing:.25em;text-transform:uppercase;font-size:.75rem;color:var(--pine);font-weight:700}
+.date p{margin:.6rem 0 0;color:var(--muted);font-size:.92rem}
+.closed{display:none;background:var(--red);color:#fff;text-align:center;padding:.8rem;font-weight:700}
+.is-closed .closed{display:block}
+
+/* floating cart */
+.fab{position:fixed;right:16px;bottom:16px;z-index:40;display:none;align-items:center;gap:.5rem;background:var(--red);color:#fff;border:2px solid var(--gold);border-radius:99px;padding:.75rem 1.1rem;font-weight:700;text-decoration:none;box-shadow:0 10px 25px rgba(0,0,0,.3)}
+.fab.on{display:flex}
+.fab span{background:#fff;color:var(--red);border-radius:99px;min-width:1.5rem;height:1.5rem;display:inline-flex;align-items:center;justify-content:center;font-size:.8rem}
+
+footer{background:#2e0812;color:#f0dcdc;text-align:center;padding:2rem 1rem;font-size:.85rem}
+footer a{color:var(--gold);text-decoration:none}
+footer .back{display:inline-block;margin-bottom:.8rem}
+footer .social{display:flex;justify-content:center;gap:1.4rem;margin:.4rem 0 1rem}
+footer .social a{display:inline-flex;align-items:center;gap:.45rem;border:1px solid rgba(196,162,101,.5);border-radius:99px;padding:.45rem .95rem}
+footer .social a:hover{background:rgba(196,162,101,.12)}
+</style>
+</head>
+<body>
+<div class="closed"><span class="pt">As encomendas de Natal estão encerradas. Obrigada! 🎄</span><span class="en">Christmas orders are now closed. Thank you! 🎄</span></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">L'Art KM Cake<small>Natal · Christmas</small></a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-set="pt" aria-pressed="true">PT</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="snow"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><span class="pt">Coleção Especial 2026</span><span class="en">Special Collection 2026</span></span>
+      <h1><span class="pt">Bolos de Natal<em>feitos à mão</em></span><span class="en">Christmas cakes<em>made by hand</em></span></h1>
+      <p class="lead"><span class="pt">Sabores que têm cheiro a Natal, preparados com carinho para a sua mesa. Escolha os seus bolos, e o pedido chega diretamente ao nosso WhatsApp.</span><span class="en">Flavours that taste like Christmas, lovingly made for your table. Choose your cakes and your order goes straight to our WhatsApp.</span></p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="#bolos"><span class="pt">Ver os bolos</span><span class="en">See the cakes</span></a>
+        <a class="btn btn-ghost" href="#prazos"><span class="pt">Prazos</span><span class="en">Key dates</span></a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/hero.jpg" alt="Christmas Luxury Box: red velvet, torta Ferrero Rocher e torta Raffaello">
+      <div class="badge"><span class="pt">Encomendas até</span><span class="en">Order by</span><b>18 Dez · Dec</b></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div>🎁 <span class="pt">Encomendas até <b>18/12</b></span><span class="en">Orders until <b>18 Dec</b></span></div>
+    <div>🎄 <span class="pt">Recolha <b>24/12 até às 14h</b></span><span class="en">Collection <b>24 Dec until 2pm</b></span></div>
+    <div>🚗 <span class="pt">Entrega <b>a partir de £10</b></span><span class="en">Delivery <b>from £10</b></span></div>
+  </div>
+</div>
+
+<section class="block" id="bolos">
+  <div class="wrap">
+    <div class="head">
+      <div class="script">Merry Christmas</div>
+      <h2><span class="pt">A nossa coleção de Natal</span><span class="en">Our Christmas collection</span></h2>
+      <p><span class="pt">Toque em “Escolher” nas boxes e bolos que quer. Pode escolher vários.</span><span class="en">Tap “Choose” on the boxes and cakes you'd like. You can pick several.</span></p>
+      <div class="divider"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="block order" id="pedido">
+  <div class="wrap">
+    <div class="head">
+      <div class="script">O seu pedido</div>
+      <h2><span class="pt">Finalizar encomenda</span><span class="en">Complete your order</span></h2>
+      <p><span class="pt">Confira os bolos, escolha recolha ou entrega e envie o pedido pelo WhatsApp.</span><span class="en">Check your cakes, choose collection or delivery and send your order via WhatsApp.</span></p>
+    </div>
+    <div class="panel">
+      <h3><span class="pt">Bolos escolhidos</span><span class="en">Your cakes</span></h3>
+      <p class="empty" id="empty"><span class="pt">Ainda não escolheu nenhum bolo.</span><span class="en">You haven't chosen any cakes yet.</span></p>
+      <ul class="items" id="items"></ul>
+
+      <div class="opts">
+        <label class="opt"><input type="radio" name="how" value="pickup" checked>
+          <span><b><span class="pt">Recolha</span><span class="en">Collection</span></b>
+          <small><span class="pt">24 de dezembro, até às 14h · grátis</span><span class="en">24 December, until 2pm · free</span></small></span></label>
+        <label class="opt"><input type="radio" name="how" value="delivery">
+          <span><b><span class="pt">Entrega</span><span class="en">Delivery</span></b>
+          <small><span class="pt">A partir de £10 · valor final confirmado conforme a morada</span><span class="en">From £10 · final fee confirmed by address</span></small></span></label>
+      </div>
+
+      <div class="fields">
+        <label><span class="pt">Nome</span><span class="en">Name</span><input id="name" autocomplete="name"></label>
+        <label><span class="pt">Telemóvel</span><span class="en">Phone</span><input id="phone" type="tel" autocomplete="tel"></label>
+        <label class="full" id="addrWrap" hidden><span class="pt">Morada e código postal</span><span class="en">Address and postcode</span><input id="addr" autocomplete="street-address"></label>
+        <label class="full"><span class="pt">Observações ou alergias (opcional)</span><span class="en">Notes or allergies (optional)</span><textarea id="notes"></textarea></label>
+      </div>
+
+      <div class="sum">
+        <div><span><span class="pt">Bolos</span><span class="en">Cakes</span></span><span id="sSub">£0</span></div>
+        <div id="rowDel" hidden><span><span class="pt">Entrega (a partir de)</span><span class="en">Delivery (from)</span></span><span>£10</span></div>
+        <div class="tot"><span><span class="pt">Total estimado</span><span class="en">Estimated total</span></span><span id="sTot">£0</span></div>
+        <div class="dep"><span><span class="pt">Sinal de 50% para confirmar</span><span class="en">50% deposit to confirm</span></span><span id="sDep">£0</span></div>
+        <p class="note"><span class="pt">A encomenda só fica confirmada após o pagamento do sinal.</span><span class="en">Your order is only confirmed once the deposit is paid.</span></p>
+      </div>
+
+      <button class="btn send" id="send" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 2.1 17.7L.5 23.5l6-1.6A11.8 11.8 0 0 0 20.5 3.5zM12 21.6a9.6 9.6 0 0 1-4.9-1.3l-.4-.2-3.6.9 1-3.5-.2-.4A9.6 9.6 0 1 1 12 21.6zm5.3-7.2c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a7.9 7.9 0 0 1-3.9-3.4c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
+        <span class="pt">Enviar pedido pelo WhatsApp</span><span class="en">Send order via WhatsApp</span>
+      </button>
+      <p class="err" id="err" role="alert"></p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="prazos">
+  <div class="wrap">
+    <div class="head">
+      <div class="script">Datas importantes</div>
+      <h2><span class="pt">Prazos de Natal</span><span class="en">Christmas key dates</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="dates">
+      <div class="date"><div class="n">18</div><div class="m"><span class="pt">Dezembro</span><span class="en">December</span></div>
+        <p><span class="pt">Último dia para encomendar</span><span class="en">Last day to order</span></p></div>
+      <div class="date"><div class="n">24</div><div class="m"><span class="pt">Dezembro</span><span class="en">December</span></div>
+        <p><span class="pt">Recolha até às 14h</span><span class="en">Collection until 2pm</span></p></div>
+      <div class="date"><div class="n">50%</div><div class="m"><span class="pt">Sinal</span><span class="en">Deposit</span></div>
+        <p><span class="pt">Para garantir a sua encomenda</span><span class="en">To secure your order</span></p></div>
+    </div>
+  </div>
+</section>
+
+<a class="fab" id="fab" href="#pedido"><span id="fabN">0</span><span class="pt" style="background:none;color:#fff;min-width:0">Ver pedido</span><span class="en" style="background:none;color:#fff;min-width:0">View order</span></a>
+
+<footer>
+  <a class="back" href="../">← <span class="pt">Voltar ao site</span><span class="en">Back to website</span></a><br>
+  <div class="social"><a href="https://www.instagram.com/lart_km_cake/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@lart_km_cake</span></a><a href="https://www.facebook.com/share/1aPYqePHMY/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21h2.9z"/></svg><span>Facebook</span></a></div>
+  © 2026 L'Art KM Cake · South London<br>
+  <span class="pt">Desenvolvido por</span><span class="en">Developed by</span> <a href="https://www.instagram.com/astera.cco/">Ástera SM</a>
+</footer>
+
+<script>
+(function(){
+  var WA = '351934461660';
+  var DELIVERY = 10;
+  var DEADLINE = new Date(Date.UTC(2026,11,18,23,59,59)); // fim do dia 18/12 em Londres (GMT)
+
+  var CAKES = [
+    {id:'luxury', img:'img/luxury-box.jpg', price:125, tag:{pt:'Box',en:'Box'},
+     pt:{n:'Christmas Luxury Box', d:'Red velvet, torta Ferrero Rocher e torta Raffaello.'},
+     en:{n:'Christmas Luxury Box', d:'Red velvet, Ferrero Rocher roll and Raffaello roll.'}},
+    {id:'duo', img:'img/golden-duo.jpg', price:65, tag:{pt:'Box',en:'Box'}, range:'£35 – £65',
+     opt:{pt:'Opção',en:'Option'},
+     pt:{n:'Christmas Golden Duo', d:'Torta Ferrero Rocher e torta Raffaello. Leve as duas ou escolha só uma.'},
+     en:{n:'Christmas Golden Duo', d:'Ferrero Rocher roll and Raffaello roll. Take both or choose just one.'},
+     flavours:[{pt:'As duas (Ferrero + Raffaello) – £65',en:'Both (Ferrero + Raffaello) – £65',short:{pt:'As duas',en:'Both'},price:65},
+               {pt:'Só Ferrero Rocher – £35',en:'Ferrero Rocher only – £35',short:{pt:'Só Ferrero Rocher',en:'Ferrero Rocher only'},price:35},
+               {pt:'Só Raffaello – £35',en:'Raffaello only – £35',short:{pt:'Só Raffaello',en:'Raffaello only'},price:35}]},
+    {id:'magic', img:'img/magic-box.jpg', price:40, tag:{pt:'Box',en:'Box'},
+     pt:{n:'Christmas Magic Box', d:'Mini red velvet e 6 cupcakes.'},
+     en:{n:'Christmas Magic Box', d:'Mini red velvet and 6 cupcakes.'}},
+    {id:'arvore', img:'img/arvore.jpg', price:45,
+     pt:{n:'Magic Christmas Tree', d:'Uma árvore de Natal comestível, decorada à mão.'},
+     en:{n:'Magic Christmas Tree', d:'An edible Christmas tree, hand-decorated.'}},
+    {id:'redvelvet', img:'img/red-velvet.jpg', price:45,
+     pt:{n:'Velvet Noël', d:'Red velvet com recheio de cream cheese.'},
+     en:{n:'Velvet Noël', d:'Red velvet with cream cheese filling.'}},
+    {id:'tronco', img:'img/tronco.jpg', price:40,
+     pt:{n:'Christmas Royal Log', d:'O clássico tronco de Natal, enrolado e decorado.'},
+     en:{n:'Christmas Royal Log', d:'The classic Christmas log, rolled and decorated.'},
+     flavours:[{pt:'Raffaello',en:'Raffaello'},{pt:'Ferrero Rocher',en:'Ferrero Rocher'},{pt:'Nutella',en:'Nutella'}]},
+    {id:'bloom', img:'img/cupcakes.jpg', price:15, tag:{pt:'Box',en:'Box'},
+     pt:{n:'Christmas Bloom', d:'Caixa com 6 cupcakes de Natal, em vermelho e verde com toque dourado.'},
+     en:{n:'Christmas Bloom', d:'Box of 6 Christmas cupcakes in red and green with a touch of gold.'}}
+  ];
+
+  var root = document.documentElement, lang = 'pt';
+  try{ var s = localStorage.getItem('lartkm-lang'); if(s==='en'||s==='pt') lang = s; }catch(e){}
+  var cart = {}; // id -> flavour index or -1
+
+  function $(id){return document.getElementById(id)}
+  function money(v){return '£'+(Math.round(v*100)/100).toFixed(v%1?2:0)}
+  function t(pt,en){return lang==='pt'?pt:en}
+
+  function setLang(l){
+    lang = l; root.dataset.lang = l; root.lang = l==='pt'?'pt-PT':'en';
+    document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed', String(b.dataset.set===l))});
+    try{localStorage.setItem('lartkm-lang', l)}catch(e){}
+    render();
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){setLang(b.dataset.set)}});
+
+  function render(){
+    var g = $('grid'); g.innerHTML = '';
+    CAKES.forEach(function(c){
+      var inCart = c.id in cart;
+      var el = document.createElement('article'); el.className = 'card'+(inCart?' in':'');
+      var sel = '';
+      if(c.flavours){
+        sel = '<label class="f" for="f-'+c.id+'">'+OL(c,lang)+'</label><select id="f-'+c.id+'">'+
+          c.flavours.map(function(f,i){return '<option value="'+i+'"'+(cart[c.id]===i?' selected':'')+'>'+f[lang]+'</option>'}).join('')+'</select>';
+      }
+      el.innerHTML =
+        '<div class="ph"><div class="bg" style="background-image:url('+c.img+')"></div><img loading="lazy" src="'+c.img+'" alt="'+c[lang].n+'">'+
+        (c.tag?'<span class="tag">'+c.tag[lang]+'</span>':'')+
+        '<span class="price">'+(c.range||money(c.price))+'</span></div>'+
+        '<div class="bd"><h3>'+c[lang].n+'</h3><p>'+c[lang].d+'</p>'+sel+
+        '<div class="add"><button type="button" class="btn btn-pine">'+(inCart?t('✓ Escolhido · remover','✓ Chosen · remove'):t('Escolher','Choose'))+'</button></div></div>';
+      el.querySelector('button').onclick = function(){
+        if(c.id in cart){ delete cart[c.id]; }
+        else { var s = el.querySelector('select'); cart[c.id] = s? +s.value : -1; }
+        render();
+      };
+      var s = el.querySelector('select');
+      if(s) s.onchange = function(){ if(c.id in cart){ cart[c.id] = +s.value; renderCart(); } };
+      g.appendChild(el);
+    });
+    renderCart();
+  }
+
+  function P(c){ var i = cart[c.id]; return (c.flavours && i>=0 && c.flavours[i].price) ? c.flavours[i].price : c.price; }
+  function FL(c,l){ var f = c.flavours[cart[c.id]]; return f.short ? f.short[l] : f[l]; }
+  function OL(c,l){ return c.opt ? c.opt[l] : (l==='pt'?'Recheio':'Filling'); }
+
+  function how(){return document.querySelector('input[name=how]:checked').value}
+
+  function renderCart(){
+    var ul = $('items'); ul.innerHTML = ''; var sub = 0, n = 0;
+    CAKES.forEach(function(c){
+      if(!(c.id in cart)) return; n++; sub += P(c);
+      var fl = c.flavours && cart[c.id] >= 0 ? FL(c,lang) : '';
+      var li = document.createElement('li');
+      li.innerHTML = '<span>'+c[lang].n+(fl?'<small>'+OL(c,lang)+': '+fl+'</small>':'')+
+        '<button class="rm" type="button">'+t('remover','remove')+'</button></span><b>'+money(P(c))+'</b>';
+      li.querySelector('.rm').onclick = function(){ delete cart[c.id]; render(); };
+      ul.appendChild(li);
+    });
+    $('empty').hidden = n>0;
+    var del = how()==='delivery';
+    $('rowDel').hidden = !del; $('addrWrap').hidden = !del;
+    var tot = sub + (del && n ? DELIVERY : 0);
+    $('sSub').textContent = money(sub); $('sTot').textContent = money(tot); $('sDep').textContent = money(tot/2);
+    $('fabN').textContent = n; $('fab').classList.toggle('on', n>0);
+  }
+  document.querySelectorAll('input[name=how]').forEach(function(r){r.onchange = renderCart});
+
+  $('send').onclick = function(){
+    var err = $('err'); err.textContent = '';
+    var ids = CAKES.filter(function(c){return c.id in cart});
+    var name = $('name').value.trim(), phone = $('phone').value.trim(), addr = $('addr').value.trim(), notes = $('notes').value.trim();
+    var del = how()==='delivery';
+    if(!ids.length){ err.textContent = t('Escolha pelo menos um bolo.','Please choose at least one cake.'); location.hash='#bolos'; return; }
+    if(!name || !phone){ err.textContent = t('Preencha o seu nome e telemóvel.','Please add your name and phone.'); return; }
+    if(del && !addr){ err.textContent = t('Indique a morada para a entrega.','Please add your delivery address.'); return; }
+    var sub = 0, lines = [];
+    ids.forEach(function(c){
+      sub += P(c);
+      var fl = c.flavours ? ' ('+FL(c,'pt')+')' : '';
+      lines.push('• '+c.pt.n+fl+' – '+money(P(c)));
+    });
+    var tot = sub + (del ? DELIVERY : 0);
+    var msg = '🎄 *Encomenda de Natal – L\'Art KM Cake*\n\n'+lines.join('\n')+'\n\n'+
+      (del ? '🚗 Entrega (a partir de £10)\nMorada: '+addr+'\n' : '🎁 Recolha: 24/12, até às 14h\n')+
+      '\nTotal estimado: '+money(tot)+'\nSinal de 50%: '+money(tot/2)+'\n\n'+
+      'Nome: '+name+'\nTelemóvel: '+phone+(notes?'\nObservações: '+notes:'')+
+      '\n\n(Idioma do cliente: '+(lang==='pt'?'Português':'English')+')';
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg), '_blank');
+  };
+
+  if(new Date() > DEADLINE){
+    document.body.classList.add('is-closed');
+    $('send').disabled = true;
+  }
+  setLang(lang);
+})();
+</script>
+</body>
+</html>
