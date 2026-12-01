@@ -777,3 +777,35 @@ body.policy-language-pt .policy-language-switch .policy-lang-btn[data-policy-lan
 .astera-credit a:hover {
   opacity: 0.7;
 }
+/* ===== Ajustes 01/12/2026 (Astera) ===== */
+/* Minha história – PC: fotos fixas no lugar (sem acompanhar a rolagem), distribuídas ao longo do texto */
+@media (min-width: 768px) {
+  .about-editorial { align-items: stretch; }
+  .about-photo-one, .about-photo-two {
+    position: static; top: auto; align-self: stretch;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 2rem;
+    margin-top: 0;
+  }
+  .about-photo-one { padding-top: 4.5rem; padding-bottom: 6rem; }
+  .about-photo-two { padding-top: 10rem; padding-bottom: 0; }
+  .about-photo-one > img:first-child { position: static; top: auto; margin-top: 0; }
+  .about-photo-one .about-added-image { margin-top: 0; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 40%; }
+  .about-editorial img { box-shadow: 0 14px 30px rgba(74, 44, 34, .10); }
+}
+
+/* Minha história – celular: fotos retas, em grade 2x2 alinhada */
+@media (max-width: 767px) {
+  .about-photo-one, .about-photo-two, .about-photo-one, .about-photo-two {
+    width: 100% !important; align-self: stretch; position: static;
+    display: grid; grid-template-columns: 1fr 1fr; gap: .65rem; margin: 0;
+  }
+  .about-photo-one { margin-top: 1rem; }
+  .about-editorial img,
+  .about-photo-one .about-added-image,
+  .about-photo-two img:first-child,
+  .about-photo-two img + img {
+    transform: none !important; margin: 0 !important;
+    aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px;
+  }
+  .about-photo-one .about-added-image { object-position: center 40%; }
+}
